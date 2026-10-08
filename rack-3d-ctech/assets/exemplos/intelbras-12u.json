@@ -1,0 +1,109 @@
+{
+  "cliente": "Cliente Exemplo",
+  "rack": {
+    "nome": "Rack 12U",
+    "local": "Sala técnica",
+    "marca": "Intelbras",
+    "modelo": "",
+    "u": 12,
+    "largura": 550,
+    "altura": 599.5,
+    "profundidade": 472,
+    "porta": true
+  },
+  "unidades": [
+    {
+      "u": 1,
+      "tipo": "patch_panel",
+      "nome": "Patch panel",
+      "portas": 24
+    },
+    {
+      "u": 2,
+      "tipo": "cover",
+      "nome": "Cover plate"
+    },
+    {
+      "u": 3,
+      "tipo": "organizador",
+      "nome": "Organizador"
+    },
+    {
+      "u": 4,
+      "tipo": "switch",
+      "nome": "Switch MikroTik",
+      "portas": 24
+    },
+    {
+      "u": 5,
+      "tipo": "organizador",
+      "nome": "Organizador"
+    },
+    {
+      "u": 6,
+      "tipo": "balun",
+      "nome": "Balun câmeras",
+      "portas": 24
+    },
+    {
+      "u": 7,
+      "tipo": "cover",
+      "nome": "Cover plate"
+    },
+    {
+      "u": 10,
+      "tipo": "bandeja",
+      "nome": "Bandeja internet",
+      "itens": [
+        {
+          "tipo": "hex",
+          "nome": "MikroTik RB760 hEX"
+        },
+        {
+          "tipo": "onu",
+          "nome": "ONU do provedor"
+        },
+        {
+          "tipo": "roteador_wifi",
+          "nome": "Roteador Huawei AX3000"
+        }
+      ]
+    },
+    {
+      "u": 12,
+      "tipo": "bandeja",
+      "nome": "Bandeja DVR/LED",
+      "itens": [
+        {
+          "tipo": "dvr",
+          "nome": "DVR de câmeras"
+        },
+        {
+          "tipo": "controladora_led",
+          "nome": "Controladora de painel de LED"
+        }
+      ]
+    }
+  ],
+  "traseira": [
+    {
+      "u": 5,
+      "tipo": "regua",
+      "nome": "Régua de tomadas AC 220 V",
+      "tomadas": 5
+    },
+    {
+      "u": 8,
+      "tipo": "regua",
+      "nome": "Régua de tomadas AC 220 V",
+      "tomadas": 5
+    }
+  ],
+  "cabos": [
+    {
+      "de": 1,
+      "para": 4,
+      "qtd": 12
+    }
+  ]
+}
